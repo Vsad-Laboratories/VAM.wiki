@@ -1,4 +1,4 @@
-# VAM — Getting Started
+# Vam
 
 **VSAD Arch Manager (VAM)** is a lightweight, professional system-management and utility platform for **Arch Linux and Arch-based distributions**.
 
