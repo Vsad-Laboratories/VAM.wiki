@@ -1,5 +1,3 @@
-# Getting Started
-
 VAM is a lightweight system-management and utility platform for Arch Linux and Arch-based distributions.
 
 ## Before You Start
