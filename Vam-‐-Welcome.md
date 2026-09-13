@@ -1,41 +1,48 @@
 **VSAD Arch Manager (VAM)**
-A lightweight system-management and utility platform for **Arch Linux and Arch-based distributions**.
+
+A lightweight, professional system-management and utility platform for **Arch Linux and Arch-based distributions**.
 
 > **We Build the Future.**
 
-## 🚀 Start Here
+---
 
-* **[Getting Started](Getting-Started)** — Learn what VAM is and how the project works.
-* **[Installation](Installation)** — Install VAM when releases are available.
-* **[User Guide](User-Guide)** — Learn how to use VAM.
-* **[CLI Reference](CLI-Reference)** — VAM command-line interface.
-* **[TUI Guide](TUI-Guide)** — Navigate the VAM terminal interface.
+## 🚀 Explore VAM
 
-## 🏗️ For Developers
+### For Users
 
-* **[Architecture](Architecture)** — Core architecture and module boundaries.
-* **[Package System](Package-System)** — `.vampkg` and VAM Packages.
-* **[Security](Security)** — Trust, capabilities, and privilege model.
-* **[Configuration](Configuration)** — VAM configuration system.
-* **[Repository](Repository)** — Package repository architecture.
-* **[Development](Development)** — Development workflow and project rules.
+* **[Getting Started](Getting-Started)** — Understand VAM and its workflow.
+* **[Installation](Installation)** — Build or install VAM.
+* **[User Guide](User-Guide)** — Learn the fundamentals.
+* **[CLI Reference](CLI-Reference)** — Command-line usage.
+* **[TUI Guide](TUI-Guide)** — Terminal interface and navigation.
+
+### For Developers
+
+* **[Architecture](Architecture)** — System architecture and boundaries.
+* **[Package System](Package-System)** — VAM Packages and `.vampkg`.
+* **[Security](Security)** — Security model and principles.
+* **[Configuration](Configuration)** — Configuration architecture.
+* **[Repository](Repository)** — Package distribution architecture.
+* **[Development](Development)** — Development standards and workflow.
 * **[Contributing](Contributing)** — Contribution guidelines.
-* **[Goals](Goals)** — Development goals and project progression.
 
-## 📌 Project Status
+---
 
-**Status:** Active Development
+## 📌 Status
 
-VAM is currently being built incrementally.
-Some Wiki and architecture pages describe **planned functionality** that is not yet implemented.
+**Active Development**
 
-For implementation status, follow the project's **Goals**, source code, commits, and CI.
+VAM is currently being engineered in public.
+
+Some documentation describes planned systems that are not yet implemented. Check the repository and current releases for actual implementation status.
+
+---
 
 ## 🔗 Project
 
-* **Source:** [[GitHub Repository](https://github.com/Vsad-Laboratories/VAM)](https://github.com/Vsad-Laboratories/VAM)
-* **Organization:** VSAD — Vortex Systems and Defenses
-* **License:** See the repository's license
+**VSAD — Vortex Systems and Defenses**
+
+**Repository:** [[Vsad-Laboratories/VAM](https://github.com/Vsad-Laboratories/VAM)](https://github.com/Vsad-Laboratories/VAM)
 
 ---
 
