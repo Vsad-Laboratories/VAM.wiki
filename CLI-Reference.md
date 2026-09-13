@@ -1,4 +1,4 @@
-<html><head></head><body><h1>CLI Reference</h1><p>VAM provides a command-line interface for direct operations.</p><h2>Current Commands</h2>
+<html><head></head><body><p>VAM provides a command-line interface for direct operations.</p><h2>Current Commands</h2>
 Command | Purpose
 -- | --
 vam | Launch the main interface
