@@ -1,5 +1,3 @@
-# TUI Guide
-
 > **Status: Planned / Early Development**
 
 The VAM TUI is the primary interactive interface for users who prefer keyboard-driven system management.
